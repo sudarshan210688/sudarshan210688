@@ -1,14 +1,15 @@
 <div align="center">
 
-<img src="https://img.shields.io/badge/SURA-QUALITY%20ENGINEERING-26282B?style=for-the-badge&labelColor=964B27" alt="SURA · Quality Engineering">
+<img src="./SURA-banner.png" width="100%" alt="Sudarshan Ramanujam - AI Quality Engineering Architect">
 
-# Sudarshan Ramanujam
-
-**AI Quality Engineering Architect · Product Builder**
+<br>
+<br>
 
 [Portfolio](https://sura-ai-intelligence-engineer-portfolio.sudarshan210688.chatgpt.site/) &nbsp; · &nbsp; [LinkedIn](https://www.linkedin.com/in/sudarshan-ramanujam/) &nbsp; · &nbsp; [GitHub activity](https://github.com/sudarshan210688?tab=overview#js-contribution-activity)
 
 </div>
+
+---
 
 I've spent more than 15 years in software testing and automation. Today I build tools that help teams check what AI agents do, trace decisions back to evidence and decide when a person needs to step in.
 
